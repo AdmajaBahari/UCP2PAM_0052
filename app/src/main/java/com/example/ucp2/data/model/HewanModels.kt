@@ -6,8 +6,9 @@ data class Hewan(
     val id: Int? = null,
     val nama: String = "",
     val jenis: String = "",
+    // Dibuat nullable karena di database kolom tanggal_lahir boleh kosong (null)
     @SerializedName("tanggal_lahir")
-    val tanggalLahir: String = "",
+    val tanggalLahir: String? = null,
     val harga: Long = 0L,
     val status: String = ""
 )
