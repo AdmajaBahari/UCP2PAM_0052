@@ -11,7 +11,7 @@ import java.util.concurrent.TimeUnit
 object RetrofitClient {
 
     // 10.0.2.2 = alamat "localhost" komputer dilihat dari emulator Android
-    private const val BASE_URL = "http://10.0.2.2:3000/api/v1/"
+    private const val BASE_URL = "http://localhost:3000/api/v1/"
 
     fun create(tokenManager: TokenManager): ApiService {
 
